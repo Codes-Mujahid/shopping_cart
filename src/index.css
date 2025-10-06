@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+.color-primary {
+  color: #4fbf8b;
+}
+.color-primary-bg {
+  color: #95e6c0;
+}
